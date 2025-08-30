@@ -1,0 +1,86 @@
+.main-container{
+    display: inline-block;
+    position: relative;
+    width:350px;
+    border:2px solid;
+    margin-left: 500px;
+    width:500px;
+    height:600px;
+    border-radius: 50px;
+    overflow:scroll;
+    scrollbar-width: none;
+    display: flex;
+    flex-direction: column;
+    
+}
+.header{
+    /*border:2px solid;*/
+    width:500px;
+    height:100px;
+    border-radius: 50px;
+    font-size: 40px;
+    position:fixed;
+    background-color: green;
+}
+.container{
+    display: inline-block;
+    border:2px solid;
+    width:40px;
+    height:40px;
+    border-radius: 50px;
+    margin-top: 10px;
+    padding:5px;
+}
+.header p{
+    display: inline-block;
+}
+.date{
+    margin-left: 180px;
+    margin-right: 180px;
+    margin-bottom: 20px;;
+    /*position:fixed;*/
+    background-color:burlywood;
+    border-radius: 20px;
+    padding:10px;
+    position: sticky;
+    top:120px;
+}
+.first{
+    margin-top:120px; 
+    margin-left:200px;
+   /* space below date */
+    background-color: aqua;
+    padding: 5px;
+    border-radius: 20px; 
+}
+.right{
+    margin-top:20px; 
+    margin-left:200px;
+   /* space below date */
+    background-color: aqua;
+    padding: 5px;
+    border-radius: 20px; 
+
+}
+
+.left{
+    margin-top:20px; 
+    margin-right:200px;
+   /* space below date */
+    background-color: aqua;
+    padding: 5px;
+    border-radius: 20px; 
+}
+.footer{
+    display:flex;
+    position: absolute;       /* stick inside chat-box */
+    bottom: 0;               /* stick to the bottom */
+    left: 0;                  /* start from left */
+    width: 100%;
+    align-items: center;             
+    background-color: dimgray;
+    padding: 10px;            
+    border-top: 2px solid #ccc;
+}
+    
+
